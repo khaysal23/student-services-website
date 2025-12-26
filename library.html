@@ -8,6 +8,138 @@
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
     <meta name="description" content="Access textbooks, research journals, e-books, and library services at the Student Library.">
 </head>
+    <style>
+        /* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+header {
+    background-color: #004080;
+    color: #fff;
+    padding: 20px 0;
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 12px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #0073e6;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 40px 0;
+    color: #004080;
+}
+
+.hero h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+}
+
+/* Sections - simplified for clean look */
+section {
+    padding: 30px 0;
+    border-bottom: 1px solid #ddd; /* subtle separation */
+    background-color: transparent; /* remove white card background */
+    box-shadow: none; /* remove shadow */
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+section h2 {
+    color: #004080;
+    margin-bottom: 12px;
+    font-size: 1.7rem;
+    border-left: 4px solid #004080; /* subtle accent */
+    padding-left: 10px;
+}
+
+ul, ol {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+ul li, ol li {
+    margin-bottom: 6px;
+    font-size: 1.05rem;
+}
+
+/* Contact Section */
+address {
+    font-style: normal;
+}
+
+address a {
+    color: #004080;
+    text-decoration: none;
+}
+
+address a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #004080;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+    border-top: 3px solid #0073e6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+}
+
+    </style>
 <body>
     <header>
         <div class="container">
@@ -78,3 +210,4 @@
     </footer>
 </body>
 </html>
+
