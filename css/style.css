@@ -24,7 +24,7 @@ body {
 }
 
 /* ======================================
-   HEADER & NAVIGATION
+   HEADER
 ====================================== */
 header {
     background-color: #004080;
@@ -34,17 +34,31 @@ header {
 
 header h1 {
     text-align: center;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
 }
 
+/* ======================================
+   NAVIGATION BAR (FIXED SHORTCOMINGS)
+====================================== */
 nav {
     text-align: center;
+    margin-top: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
 }
 
 nav a {
     color: #ffffff;
     text-decoration: none;
-    margin: 0 10px;
+    margin: 0 8px;
     padding: 6px 12px;
     border-radius: 4px;
     transition: background-color 0.3s;
@@ -74,7 +88,7 @@ nav a.active {
 }
 
 /* ======================================
-   GENERAL SECTIONS
+   MAIN SECTIONS
 ====================================== */
 section {
     padding: 30px 0;
@@ -114,12 +128,12 @@ li {
 }
 
 /* ======================================
-   TABLES (ADMISSIONS, ETC.)
+   TABLES (ADMISSIONS, DEADLINES)
 ====================================== */
 table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 10px;
+    margin-top: 15px;
 }
 
 table th,
@@ -131,6 +145,61 @@ table td {
 
 table th {
     background-color: #e6f0ff;
+}
+
+/* ======================================
+   NEWS PAGE
+====================================== */
+.news-item {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ccc;
+}
+
+.news-item h3 {
+    color: #004080;
+    margin-bottom: 5px;
+}
+
+.news-item .date {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+/* ======================================
+   NEWS FORM (ADD NEWS)
+====================================== */
+.news-form {
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+.news-form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.news-form input,
+.news-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+}
+
+.news-form button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #004080;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+}
+
+.news-form button:hover {
+    background-color: #0073e6;
 }
 
 /* ======================================
@@ -169,12 +238,12 @@ footer {
 }
 
 /* ======================================
-   RESPONSIVE (MOBILE)
+   RESPONSIVE DESIGN
 ====================================== */
 @media (max-width: 768px) {
-    nav a {
+    nav li {
         display: block;
-        margin: 8px 0;
+        margin: 6px 0;
     }
 
     .hero h2 {
